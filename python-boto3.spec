@@ -3,7 +3,7 @@
 
 Name:           python-%{pkgname}
 Version:        1.17.14
-Release:        ROCKIT7.rc1%{?buildid}%{?byte_code_mark}%{?dist}
+Release:        ROCKIT7.rc2%{?buildid}%{?byte_code_mark}%{?dist}
 Summary:        The AWS SDK for Python
 
 License:        ASL 2.0
